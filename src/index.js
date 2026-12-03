@@ -29,6 +29,8 @@ export default {
 						const imageData = await imageResponse.arrayBuffer();
 						await env.BLOG_PICTURE.put(resoureName, imageData);
 						object = await env.BLOG_PICTURE.get(resoureName);
+					} else {
+						console.log(JSON.stringify(imageResponse));
 					}
 				} else {
 					result = "R2";
